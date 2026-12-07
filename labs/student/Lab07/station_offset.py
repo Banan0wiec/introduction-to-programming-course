@@ -65,7 +65,12 @@ def estimate_offset(positions, before_date, after_date):
 
     print(f"Delta east: {delta_east:.3f} mm")
     print(f"Delta north: {delta_north:.3f} mm")
-    return None
+
+    result = {
+        "delta_east_mm": delta_east,
+        "delta_north_mm": delta_north,
+    }
+    return result
 
 
 def main():
